@@ -120,11 +120,11 @@ const Hero = ({ onCtaClick }: { onCtaClick: () => void }) => {
             </div>
 
             <h1 className="font-serif text-4xl md:text-5xl lg:text-7xl text-white leading-[1.1] mb-8">
-              Separação jurídica <span className="text-brand-gold italic block mt-2">segura e humanizada.</span>
+              Problemas com seu voo? <span className="text-brand-gold italic block mt-2">Nós buscamos sua indenização.</span>
             </h1>
 
             <p className="font-sans text-gray-400 text-lg md:text-xl mb-10 leading-relaxed max-w-xl mx-auto lg:mx-0">
-              Conduzimos seu processo com <span className="text-white font-medium">discrição absoluta</span> e foco no menor desgaste emocional possível para sua família.
+              Voo cancelado, atrasado ou bagagem extraviada? Defendemos seus direitos contra as <span className="text-white font-medium">companhias aéreas</span> com agilidade e eficiência.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-5 justify-center lg:justify-start mb-12">
@@ -143,26 +143,26 @@ const Hero = ({ onCtaClick }: { onCtaClick: () => void }) => {
                   <ShieldCheck size={20} className="text-brand-gold/70 group-hover:text-brand-gold" />
                 </div>
                 <div className="text-left">
-                  <p className="text-[10px] text-gray-500 uppercase tracking-widest font-bold mb-0.5">Segurança</p>
-                  <p className="text-sm text-gray-300 font-medium">Sigilo Total</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-3 group">
-                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-brand-gold/30 transition-colors">
-                  <Users size={20} className="text-brand-gold/70 group-hover:text-brand-gold" />
-                </div>
-                <div className="text-left">
-                  <p className="text-[10px] text-gray-500 uppercase tracking-widest font-bold mb-0.5">Foco</p>
-                  <p className="text-sm text-gray-300 font-medium">Humanizado</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-3 group">
-                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-brand-gold/30 transition-colors">
-                  <Calculator size={20} className="text-brand-gold/70 group-hover:text-brand-gold" />
-                </div>
-                <div className="text-left">
                   <p className="text-[10px] text-gray-500 uppercase tracking-widest font-bold mb-0.5">Agilidade</p>
-                  <p className="text-sm text-gray-300 font-medium">Região Metropolitana</p>
+                  <p className="text-sm text-gray-300 font-medium">Processo Digital</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-3 group">
+                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-brand-gold/30 transition-colors">
+                  <HeartHandshake size={20} className="text-brand-gold/70 group-hover:text-brand-gold" />
+                </div>
+                <div className="text-left">
+                  <p className="text-[10px] text-gray-500 uppercase tracking-widest font-bold mb-0.5">Suporte</p>
+                  <p className="text-sm text-gray-300 font-medium">Sem Custo Inicial</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-3 group">
+                <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center border border-white/10 group-hover:border-brand-gold/30 transition-colors">
+                  <CheckCircle2 size={20} className="text-brand-gold/70 group-hover:text-brand-gold" />
+                </div>
+                <div className="text-left">
+                  <p className="text-[10px] text-gray-500 uppercase tracking-widest font-bold mb-0.5">Especialidade</p>
+                  <p className="text-sm text-gray-300 font-medium">Foco no Passageiro</p>
                 </div>
               </div>
             </div>
@@ -214,11 +214,11 @@ const EmpathySection = ({ onCtaClick }: { onCtaClick: () => void }) => {
           </div>
         </div>
         <h2 className="font-serif text-3xl md:text-5xl text-brand-dark mb-8 font-semibold tracking-tight">
-          Separação é difícil e você não precisa enfrentar isso <span className="text-brand-gold italic">sozinho.</span>
+          Problemas com voos são frustrantes e você não deve <span className="text-brand-gold italic">arcar com esse prejuízo.</span>
         </h2>
         <div className="w-20 h-1 bg-brand-gold/30 mx-auto mb-10"></div>
         <p className="font-sans text-gray-500 text-lg md:text-xl leading-relaxed mb-12 max-w-2xl mx-auto">
-          Sabemos que este é um momento de incertezas. Nossa missão é trazer clareza e segurança jurídica, conduzindo cada passo com o máximo sigilo e respeito à sua história.
+          Cancelamentos e atrasos causam danos financeiros e emocionais. Nossa missão é garantir que você seja indenizado de forma justa e rápida, sem burocracia.
         </p>
         <Button onClick={onCtaClick} variant="primary" className="px-12 py-5 text-lg shadow-xl shadow-brand-gold/20">
           Quero uma Orientação Especializada
@@ -231,33 +231,33 @@ const EmpathySection = ({ onCtaClick }: { onCtaClick: () => void }) => {
 const ExpertiseSection = () => {
   const services: (ServiceItem & { icon: React.ReactNode })[] = [
     {
-      title: "Divórcio Consensual ou Litigioso",
-      description: "Atuamos tanto em casos amigáveis quanto em situações de conflito, garantindo que seus direitos patrimoniais e familiares sejam defendidos com estratégia e postura ética.",
-      icon: <HeartHandshake size={32} />
+      title: "Voo Cancelado",
+      description: "Se seu voo foi cancelado sem aviso prévio adequado, você pode ter direito a indenização por danos morais e materiais, além da assistência material imediata.",
+      icon: <X size={32} />
     },
     {
-      title: "Dissolução de União Estável",
-      description: "Regularizamos o fim da união estável com análise detalhada de bens e direitos, conforme o regime aplicável, trazendo segurança jurídica para sua nova etapa.",
-      icon: <FileText size={32} />
+      title: "Atraso de Voo",
+      description: "Atrasos superiores a 4 horas geram direito a indenização. Garantimos que a companhia aérea assuma a responsabilidade pelo tempo perdido e transtornos causados.",
+      icon: <Phone size={32} />
     },
     {
-      title: "Guarda e Convivência",
-      description: "Orientação focada no bem-estar dos filhos, buscando soluções equilibradas e juridicamente corretas para a organização do cotidiano familiar.",
-      icon: <Baby size={32} />
+      title: "Extravio de Bagagem",
+      description: "Sua mala não chegou ou foi danificada? Auxiliamos na busca por reparação integral pelos bens perdidos e pelo desconforto da situação.",
+      icon: <Users size={32} />
     },
     {
-      title: "Pensão Alimentícia",
-      description: "Cálculo, revisão ou execução de pensão, assegurando que as necessidades de quem recebe e as possibilidades de quem paga sejam respeitadas de forma justa.",
-      icon: <Calculator size={32} />
+      title: "Overbooking (Preterição)",
+      description: "Foi impedido de embarcar mesmo com a passagem em mãos? O overbooking é uma prática abusiva que gera indenizações significativas ao passageiro.",
+      icon: <Shield size={32} />
     },
     {
-      title: "Partilha de Bens",
-      description: "Estudo minucioso do patrimônio para uma divisão correta e transparente, preservando seus direitos e evitando prejuízos desnecessários.",
-      icon: <Scale size={32} />
+      title: "Perda de Conexão",
+      description: "Perdeu uma conexão importante por culpa da companhia? Buscamos a reparação pelos danos sofridos, como perda de eventos, hotéis ou compromissos.",
+      icon: <ArrowRight size={32} />
     },
     {
-      title: "Regularização Jurídica",
-      description: "Para quem já está separado de fato e deseja formalizar a situação no papel, evitando problemas futuros e garantindo paz de espírito.",
+      title: "Assistência Material",
+      description: "A companhia não forneceu alimentação ou hospedagem durante o atraso? Exigimos o reembolso e a compensação pela falha no dever de assistência.",
       icon: <CheckCircle2 size={32} />
     }
   ];
@@ -270,11 +270,11 @@ const ExpertiseSection = () => {
       <div className="max-w-6xl mx-auto px-4 md:px-8 relative z-10">
         <div className="text-center mb-16 max-w-3xl mx-auto">
           <h2 className="font-serif text-3xl md:text-5xl text-white mb-6 leading-tight">
-            Nossa Atuação Especializada em <span className="text-brand-gold italic">Direito de Família</span>
+            Nossa Atuação Especializada em <span className="text-brand-gold italic">Direito Aéreo</span>
           </h2>
           <div className="w-20 h-1 bg-brand-gold mx-auto mb-6"></div>
           <p className="text-gray-400 text-lg">
-            Oferecemos suporte jurídico estratégico e humano para cada uma das suas necessidades, conduzindo processos com excelência técnica e discrição absoluta.
+            Defendemos os direitos dos passageiros contra abusos das companhias aéreas, garantindo indenizações justas por falhas na prestação de serviço.
           </p>
         </div>
 
@@ -297,7 +297,7 @@ const ExpertiseSection = () => {
         </div>
 
         <div className="text-center mt-8">
-          <p className="text-gray-500 text-sm italic">Cuidamos de toda a documentação, inclusive testamentos e planejamentos sucessórios.</p>
+          <p className="text-gray-500 text-sm italic">Atuamos com rapidez para garantir que seus direitos sejam respeitados perante as regulamentações da ANAC e o Código de Defesa do Consumidor.</p>
         </div>
       </div>
     </section>
@@ -336,11 +336,11 @@ const SecondTeamSection = ({ onCtaClick }: { onCtaClick: () => void }) => {
               <Scale size={28} />
             </div>
             <h2 className="font-serif text-3xl md:text-4xl mb-6 text-brand-dark">
-              Conte com orientação jurídica clara e acolhedora
+              Conte com orientação jurídica especializada em passageiros
             </h2>
             <div className="w-16 h-1 bg-brand-gold mb-8"></div>
             <p className="text-gray-600 text-lg mb-8 leading-relaxed">
-              Agende uma consulta e entenda seus direitos, próximos passos e as melhores alternativas para o seu caso. Nossa equipe está preparada para oferecer o suporte necessário com empatia e técnica.
+              Agende uma consulta e entenda como recuperar seu prejuízo. Nossa equipe analisa seu caso gratuitamente e você só paga se ganharmos a indenização.
             </p>
             <Button onClick={onCtaClick} variant="primary" className="w-full md:w-auto shadow-lg shadow-brand-gold/30">
               Quero falar com um advogado agora
@@ -470,20 +470,20 @@ const ReviewSection = () => {
 const FAQSection = () => {
   const faqs: FaqItem[] = [
     {
-      question: "Quanto tempo demora uma separação?",
-      answer: "Depende se há acordo entre as partes. Quando existe consenso, o processo costuma ser rápido e pode ser resolvido em cartório em poucos dias. Nos casos com divergências (litigioso), o tempo varia conforme a situação, o volume de processos no judiciário e as decisões que precisam ser tomadas pelo juiz."
+      question: "Quanto tempo tenho para reclamar um voo atrasado ou cancelado?",
+      answer: "Para voos domésticos, o prazo é de até 5 anos. Para voos internacionais, o prazo é de 2 anos, conforme as convenções internacionais e o Código de Defesa do Consumidor."
     },
     {
-      question: "Posso me separar mesmo se o outro não concordar?",
-      answer: "Sim. Ninguém é obrigado a permanecer casado. Se uma das partes deseja o divórcio, ele acontecerá, mesmo que a outra parte não concorde ou se recuse a assinar. Nesses casos, entra-se com um divórcio litigioso."
+      question: "Qual o valor médio de uma indenização por danos morais?",
+      answer: "Os valores variam conforme a gravidade do caso, o tempo de atraso e se houve assistência da companhia. Em geral, as indenizações por voos cancelados ou grandes atrasos podem variar entre R$ 3.000,00 e R$ 10.000,00 por passageiro."
     },
     {
-      question: "Preciso estar junto do meu ex para fazer a separação?",
-      answer: "Não. Hoje em dia, a maioria dos procedimentos pode ser feita sem que o casal precise se encontrar. Tanto no divórcio consensual quanto no litigioso, as partes podem ser representadas por seus advogados, evitando constrangimentos."
+      question: "Preciso pagar adiantado para entrar com o processo?",
+      answer: "Não. Atuamos no modelo de 'Success Fee', onde você só paga os honorários se houver êxito na obtenção da indenização. A análise do caso é feita sem custo inicial para o passageiro."
     },
     {
-      question: "A separação pode ser feita online?",
-      answer: "Sim! Atualmente, o divórcio extrajudicial (em cartório) pode ser feito de forma 100% digital, por videoconferência e assinatura digital. O divórcio judicial também tramita de forma eletrônica."
+      question: "O que devo guardar de prova para o processo?",
+      answer: "Guarde o cartão de embarque (mesmo o do voo alterado), fotos do painel do aeroporto, comprovantes de gastos com alimentação/transporte e qualquer e-mail ou SMS enviado pela companhia aérea comunicando o problema."
     }
   ];
 
@@ -547,7 +547,7 @@ const Footer = ({ onOpenPrivacy, onOpenTerms }: { onOpenPrivacy: () => void, onO
         </div>
 
         <p className="text-sm leading-relaxed max-w-md mb-8 text-gray-500">
-          Escritório especializado em Direito de Família. Nosso compromisso é com a resolução ética e segura de conflitos familiares.
+          Escritório especializado em Direito Aéreo e Defesa do Passageiro. Nosso compromisso é com a reparação justa e eficiente de danos sofridos em viagens aéreas.
         </p>
 
         <div className="flex flex-wrap justify-center gap-6 text-xs text-gray-500 uppercase tracking-wider mb-8">
@@ -597,14 +597,10 @@ function App() {
   useEffect(() => {
     const typebotInitScript = document.createElement("script");
     typebotInitScript.type = "module";
-
-    typebotInitScript.innerHTML = `import Typebot from 'https://cdn.jsdelivr.net/npm/@typebot.io/js@0.2/dist/web.js'
+    typebotInitScript.innerHTML = `import Typebot from 'https://cdn.jsdelivr.net/npm/@typebot.io/js@0.3/dist/web.js'
     
-    // Explicitly set the window object to store the opened state
-    window.isChatOpen = false;
-
     Typebot.initBubble({
-      typebot: "bbadvlp",
+      typebot: "bbadvlpaereo",
       apiHost: "https://flow.creativelane.com.br",
       theme: {
         button: { 
@@ -614,16 +610,13 @@ function App() {
         },
         chatWindow: { backgroundColor: "#F8F8F8" },
       },
-      onOpen: () => { window.isChatOpen = true; },
-      onClose: () => { window.isChatOpen = false; }
     });
-    
     window.Typebot = Typebot;
     `;
     document.body.append(typebotInitScript);
 
     return () => {
-      // Best effort cleanup
+      // Cleanup for dev HMR
       if (document.body.contains(typebotInitScript)) {
         document.body.removeChild(typebotInitScript);
       }
@@ -635,10 +628,11 @@ function App() {
   };
 
   const openChat = () => {
-    if ((window as any).Typebot) {
-      (window as any).Typebot.toggle();
+    const typebot = (window as any).Typebot;
+    if (typebot && typeof typebot.toggle === 'function') {
+      typebot.toggle();
     } else {
-      console.log('Typebot loading...');
+      console.warn('Typebot not initialized yet or not loaded correctly.');
     }
   }
 
